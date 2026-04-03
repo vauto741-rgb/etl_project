@@ -1,0 +1,45 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Dagster local
+.dagster/
+dagster_home/
+
+# Logs/temp
+*.log
+tmp/
+temp/
+
+# IDE/SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
